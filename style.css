@@ -637,11 +637,11 @@ section {
     width: 100%;
   }
   .container button{
-    width: 4rem;
-    height: 4rem;
+    width: 5rem;
+    height: 5rem;
   }
   .container button img{
-    width: 1.4rem;
+    width: 2rem;
   }
    .container p{
     font-size: 1rem;
@@ -653,7 +653,9 @@ section {
   }
    .containers{
   width: 100%;
+  padding: 2rem;
   height: 10rem;
+  display: flex;
    }
    .containers img{
       width: 5rem;
@@ -661,6 +663,7 @@ section {
    }
    .containers h1{
     font-size: 2rem;
+    margin-bottom: 7px;
    }
    .birlashuv{
     display: flex;
@@ -716,8 +719,8 @@ section {
    }
    .icon2 {
     position: absolute;
-    top: 330rem;
-    left: 31rem;
+    top: 334rem;
+    left: 33rem;
     width: 3rem;
     height: 3rem;
    }
